@@ -1,24 +1,52 @@
-using System.Diagnostics;
+using Microsoft.AspNetCore.Mvc.ActionConstraints;
+using System.Text;
 using Microsoft.AspNetCore.Mvc;
-using LabApp.Models;
+using Microsoft.AspNetCore.Mvc.Infrastructure;
+using Microsoft.AspNetCore.Mvc.Routing;
 
 namespace LabApp.Controllers;
 
 public class HomeController : Controller
 {
-    public IActionResult Index()
+    private readonly IActionDescriptorCollectionProvider _provider;
+
+    public HomeController(IActionDescriptorCollectionProvider provider)
     {
-        return View();
+        _provider = provider;
     }
 
-    public IActionResult Privacy()
+    public IActionResult Index() => View();
+    public IActionResult Privacy() => View();
+
+    public IActionResult Docs(string? path) =>
+        Content($"Przechwycona ścieżka: {path ?? "(brak)"}");
+
+    public IActionResult Routes()
     {
-        return View();
+        var sb = new StringBuilder();
+        sb.AppendLine("| Adres / Wzorzec | Kontroler.Akcja | Metoda HTTP |");
+        sb.AppendLine("|---|---|---|");
+
+        foreach (var ad in _provider.ActionDescriptors.Items)
+        {
+            var pattern = ad.AttributeRouteInfo?.Template ?? "(konwencjonalna)";
+            var name = ad.DisplayName?.Split(' ')[0] ?? ad.DisplayName;
+            var methods = ad.ActionConstraints?.OfType<HttpMethodActionConstraint>()
+                .FirstOrDefault()?.HttpMethods;
+            var httpMethod = methods != null ? string.Join(", ", methods) : "ANY";
+
+            sb.AppendLine($"| `{pattern}` | `{name}` | {httpMethod} |");
+        }
+
+        return Content(sb.ToString(), "text/plain; charset=utf-8");
     }
 
-    [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
-    public IActionResult Error()
+    public IActionResult Boom() => throw new InvalidOperationException("Celowy wyjątek");
+
+    public IActionResult HttpStatus(int code)
     {
-        return View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
+        Response.StatusCode = code;
+        ViewBag.StatusCode = code;
+        return View();
     }
 }

@@ -14,7 +14,31 @@
     <configurations />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d43a917c-5d63-48c9-a763-6773af7874ac" name="Changes" comment="" />
+    <list default="true" id="d43a917c-5d63-48c9-a763-6773af7874ac" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/LabApp/Areas/Admin/Controllers/AuthorsController.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabApp/Areas/Admin/Controllers/DashboardController.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabApp/Areas/Admin/Views/_ViewImports.cshtml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabApp/Areas/Admin/Views/_ViewStart.cshtml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabApp/Filters/AppFilters.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabApp/Middleware/RequestTimingMiddleware.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabApp/Models/AuthorStoreMemory.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabApp/Views/Book/Details.cshtml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabApp/Views/Home/HttpStatus.cshtml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.LaboratoriumAsp/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.LaboratoriumAsp/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LabApp/Controllers/BookController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/Controllers/BookController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LabApp/Controllers/HomeController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/Controllers/HomeController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LabApp/Views/Book/_BookRow.cshtml" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/Views/Book/_BookRow.cshtml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LabApp/obj/Debug/net10.0/LabApp.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/obj/Debug/net10.0/LabApp.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LabApp/obj/Debug/net10.0/LabApp.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/obj/Debug/net10.0/LabApp.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LabApp/obj/Debug/net10.0/LabApp.GeneratedMSBuildEditorConfig.editorconfig" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/obj/Debug/net10.0/LabApp.GeneratedMSBuildEditorConfig.editorconfig" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LabApp/obj/Debug/net10.0/LabApp.assets.cache" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/obj/Debug/net10.0/LabApp.assets.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LabApp/obj/LabApp.csproj.nuget.dgspec.json" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/obj/LabApp.csproj.nuget.dgspec.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LabApp/obj/LabApp.csproj.nuget.g.props" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/obj/LabApp.csproj.nuget.g.props" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LabApp/obj/project.assets.json" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/obj/project.assets.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LabApp/obj/project.nuget.cache" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/obj/project.nuget.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LabApp/obj/project.packagespec.json" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/obj/project.packagespec.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LabApp/obj/rider.project.restore.info" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/obj/rider.project.restore.info" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -46,8 +70,23 @@
   }
 }</component>
   <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/LabApp/Areas/Admin/Controllers/AuthorsController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/LabApp/Areas/Admin/Controllers/DashboardController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/LabApp/Areas/Admin/Views/_ViewImports.cshtml" root0="FORCE_HIGHLIGHTING" root1="FORCE_HIGHLIGHTING" root2="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/LabApp/Areas/Admin/Views/_ViewStart.cshtml" root0="FORCE_HIGHLIGHTING" root1="FORCE_HIGHLIGHTING" root2="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/LabApp/Controllers/BookController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/LabApp/Filters/AppFilters.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/LabApp/Middleware/RequestTimingMiddleware.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/LabApp/Models/AuthorStoreMemory.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/LabApp/Models/BookFormViewModel.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/LabApp/Models/BookStoreMemory.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/LabApp/Models/IsbnAttribute.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/LabApp/Models/NotInFutureAttribute.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/LabApp/Views/Book/Create.cshtml" root0="FORCE_HIGHLIGHTING" root1="FORCE_HIGHLIGHTING" root2="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/LabApp/Views/Book/Details.cshtml" root0="FORCE_HIGHLIGHTING" root1="FORCE_HIGHLIGHTING" root2="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/LabApp/Views/Home/HelloV.cshtml" root0="FORCE_HIGHLIGHTING" root1="FORCE_HIGHLIGHTING" root2="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/LabApp/Views/Book/Index.cshtml" root0="FORCE_HIGHLIGHTING" root1="FORCE_HIGHLIGHTING" root2="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/LabApp/Views/Book/_BookRow.cshtml" root0="FORCE_HIGHLIGHTING" root1="FORCE_HIGHLIGHTING" root2="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/LabApp/Views/Home/HttpStatus.cshtml" root0="FORCE_HIGHLIGHTING" root1="FORCE_HIGHLIGHTING" root2="FORCE_HIGHLIGHTING" />
   </component>
   <component name="McpProjectServerCommands">
     <commands />
@@ -56,61 +95,61 @@
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.329625554372012" />
-      <entry key="MS500" value="2.9260858526501368" />
-      <entry key="S2" value="4.796484922163872" />
-      <entry key="S5" value="5.465064448581965" />
-      <entry key="S10" value="5.722611566307618" />
-      <entry key="S30" value="5.914462884977475" />
-      <entry key="S60" value="6.354867759687559" />
-      <entry key="M2" value="8.747823628238365" />
-      <entry key="M5" value="15.001345925500441" />
-      <entry key="M10" value="19.44018280026773" />
-      <entry key="M15" value="21.425330032878215" />
-      <entry key="M30" value="23.835209446339775" />
-      <entry key="H1" value="25.287741897741228" />
-      <entry key="H2" value="26.104762938242988" />
-      <entry key="H4" value="26.54157485414905" />
-      <entry key="D1" value="26.921996159374977" />
-      <entry key="W1" value="26.98881604699038" />
+      <entry key="MS100" value="1.0528280275555644" />
+      <entry key="MS500" value="2.6429421812994955" />
+      <entry key="S2" value="5.254810013679672" />
+      <entry key="S5" value="6.22143076921341" />
+      <entry key="S10" value="6.59581490362762" />
+      <entry key="S30" value="6.868731007096243" />
+      <entry key="S60" value="7.13723286250526" />
+      <entry key="M2" value="8.272466127947942" />
+      <entry key="M5" value="14.204917935193883" />
+      <entry key="M10" value="23.99972689714218" />
+      <entry key="M15" value="30.51128931810028" />
+      <entry key="M30" value="40.1810204990309" />
+      <entry key="H1" value="46.76372139789436" />
+      <entry key="H2" value="50.643916590411145" />
+      <entry key="H4" value="52.757811403284805" />
+      <entry key="D1" value="54.61695359789988" />
+      <entry key="W1" value="54.94504409585525" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
       <entry key="S2" value="0.0" />
-      <entry key="S5" value="7.898485946192644E-170" />
-      <entry key="S10" value="2.8104245135197337E-85" />
-      <entry key="S30" value="6.550241440525972E-29" />
-      <entry key="S60" value="8.093356189199862E-15" />
-      <entry key="M2" value="8.996308236826851E-8" />
-      <entry key="M5" value="0.0015192377067007202" />
-      <entry key="M10" value="0.03897739994792777" />
-      <entry key="M15" value="0.11495871755029746" />
-      <entry key="M30" value="0.33905562604135825" />
-      <entry key="H1" value="0.5822848323985077" />
-      <entry key="H2" value="0.7630759021214782" />
-      <entry key="H4" value="0.8735421581821214" />
-      <entry key="D1" value="0.9777188273863766" />
-      <entry key="W1" value="0.9967861543732845" />
+      <entry key="S5" value="5.065010149197842E-223" />
+      <entry key="S10" value="7.116888469828533E-112" />
+      <entry key="S30" value="8.928189234872147E-38" />
+      <entry key="S60" value="2.9880075694134616E-19" />
+      <entry key="M2" value="5.466267071241086E-10" />
+      <entry key="M5" value="1.972769471705673E-4" />
+      <entry key="M10" value="0.014045531217101302" />
+      <entry key="M15" value="0.058213732541483085" />
+      <entry key="M30" value="0.24127522156550385" />
+      <entry key="H1" value="0.49119774181637277" />
+      <entry key="H2" value="0.70085500769872" />
+      <entry key="H4" value="0.8371708354324822" />
+      <entry key="D1" value="0.9708132201076035" />
+      <entry key="W1" value="0.9957773423853138" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.2751392916742792" />
-      <entry key="MS500" value="2.8619992082134424" />
-      <entry key="S2" value="4.7703839736475695" />
-      <entry key="S5" value="5.453458814761338" />
-      <entry key="S10" value="5.716596080279348" />
-      <entry key="S30" value="5.912405039128328" />
-      <entry key="S60" value="6.353760935123149" />
-      <entry key="M2" value="8.74706377377885" />
-      <entry key="M5" value="15.00234334468377" />
-      <entry key="M10" value="19.478687308628963" />
-      <entry key="M15" value="21.539761964225516" />
-      <entry key="M30" value="24.173707843112854" />
-      <entry key="H1" value="25.869591653995634" />
-      <entry key="H2" value="26.86756348531878" />
-      <entry key="H4" value="27.414961710049223" />
-      <entry key="D1" value="27.899686336069788" />
-      <entry key="W1" value="27.98559803610055" />
+      <entry key="MS100" value="1.0172827639665085" />
+      <entry key="MS500" value="2.6127355829565087" />
+      <entry key="S2" value="5.232499736207448" />
+      <entry key="S5" value="6.2100416688883495" />
+      <entry key="S10" value="6.589629220421394" />
+      <entry key="S30" value="6.866548157134795" />
+      <entry key="S60" value="7.136032947838245" />
+      <entry key="M2" value="8.271020203781015" />
+      <entry key="M5" value="14.202104608767517" />
+      <entry key="M10" value="24.010690592762867" />
+      <entry key="M15" value="30.566775056769995" />
+      <entry key="M30" value="40.42033178240637" />
+      <entry key="H1" value="47.25366625640787" />
+      <entry key="H2" value="51.34404759562055" />
+      <entry key="H4" value="53.59459045577228" />
+      <entry key="D1" value="55.58769681964195" />
+      <entry key="W1" value="55.940811315121834" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -125,25 +164,25 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;.NET Launch Settings Profile.LabApp: http.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;Rebasing lab1&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    ".NET Launch Settings Profile.LabApp: http.executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "cidr.known.project.marker": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "lab3",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
   }
-}</component>
+}]]></component>
   <component name="RunManager" selected=".NET Launch Settings Profile.LabApp: http">
     <configuration name="LabApp: http" type="LaunchSettings" factoryName=".NET Launch Settings Profile">
       <option name="LAUNCH_PROFILE_PROJECT_FILE_PATH" value="$PROJECT_DIR$/LabApp/LabApp.csproj" />
@@ -208,7 +247,8 @@
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
     <MESSAGE value="new branch" />
     <MESSAGE value="end of lab1" />
-    <option name="LAST_COMMIT_MESSAGE" value="end of lab1" />
+    <MESSAGE value="commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="commit" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

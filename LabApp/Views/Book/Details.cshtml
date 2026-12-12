@@ -1,0 +1,11 @@
+@model LaboratoriumAsp.Models.Book
+
+<h2>@Model.Title</h2>
+<ul class="list-group mb-3">
+    <li class="list-group-item"><strong>Autor:</strong> @Model.Author</li>
+    <li class="list-group-item"><strong>ISBN:</strong> @Model.Isbn</li>
+    <li class="list-group-item"><strong>Rok wydania:</strong> @Model.PublicationDate?.Year</li>
+    <li class="list-group-item"><strong>Liczba stron:</strong> @Model.NumPages</li>
+    <li class="list-group-item"><strong>Cena:</strong> @Model.Price.ToString("C")</li>
+</ul>
+<a asp-action="Index" class="btn btn-secondary">Powrót do listy</a>

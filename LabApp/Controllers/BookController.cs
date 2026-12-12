@@ -1,8 +1,11 @@
 using Microsoft.AspNetCore.Mvc;
 using LaboratoriumAsp.Models;
+using LabApp.Filters;
 
 namespace LabApp.Controllers;
-
+[ServiceFilter(typeof(LogActionFilter))]
+[MeasureTime]
+[SecondOrderFilter(Order = -1)]
 public class BookController : Controller
 {
     [HttpGet]
@@ -26,5 +29,36 @@ public class BookController : Controller
 
         TempData["Success"] = $"Dodano książkę „{vm.Title}”.";
         return RedirectToAction(nameof(Index));
+    }
+    public IActionResult ByYear(int year)
+    {
+        var filtered = BookStoreMemory.Books
+            .Where(b => b.PublicationDate?.Year == year)
+            .ToList();
+        return View("Index", filtered);
+    }
+
+    public IActionResult ByIsbn(string isbn)
+    {
+        var book = BookStoreMemory.Books
+            .FirstOrDefault(b => b.Isbn.Replace("-", "") == isbn);
+        if (book == null) return NotFound();
+        return RedirectToAction(nameof(Details), new { id = book.Id });
+    }
+
+    [HttpGet("Book/Details/{id:int}")]
+    public IActionResult Details(int id)
+    {
+        var book = BookStoreMemory.Books.FirstOrDefault(b => b.Id == id);
+        if (book == null) return NotFound();
+        return View(book);
+    }
+
+    public IActionResult Archive(int year, int month)
+    {
+        var filtered = BookStoreMemory.Books
+            .Where(b => b.PublicationDate?.Year == year)
+            .ToList();
+        return View("Index", filtered);
     }
 }

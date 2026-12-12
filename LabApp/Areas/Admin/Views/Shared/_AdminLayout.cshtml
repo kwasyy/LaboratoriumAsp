@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="utf-8" />
+    <title>Admin - @ViewData["Title"]</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+</head>
+<body class="bg-light">
+<nav class="navbar navbar-dark bg-dark mb-4 px-3">
+    <a class="navbar-brand" asp-area="Admin" asp-controller="Dashboard" asp-action="Index">Admin Panel</a>
+    <div class="navbar-nav flex-row gap-3">
+        <a class="nav-link" asp-area="Admin" asp-controller="Dashboard" asp-action="Index">Dashboard</a>
+        <a class="nav-link" asp-area="Admin" asp-controller="Authors" asp-action="Index">Autorzy</a>
+        <a class="nav-link text-warning" asp-area="" asp-controller="Book" asp-action="Index">← Sklep</a>
+    </div>
+</nav>
+<div class="container">@RenderBody()</div>
+</body>
+</html>

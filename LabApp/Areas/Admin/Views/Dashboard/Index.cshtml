@@ -1,0 +1,16 @@
+@model List<KeyValuePair<string, long>>
+@{ ViewData["Title"] = "Dashboard"; }
+
+<h2>Panel Administratora</h2>
+<p>Łączna liczba żądań: <strong>@ViewBag.TotalRequests</strong></p>
+
+<h4>Top 5 najpopularniejszych ścieżek</h4>
+<table class="table table-bordered bg-white">
+    <thead><tr><th>Ścieżka</th><th>Wywołania</th></tr></thead>
+    <tbody>
+    @foreach (var item in Model)
+    {
+        <tr><td>@item.Key</td><td>@item.Value</td></tr>
+    }
+    </tbody>
+</table>

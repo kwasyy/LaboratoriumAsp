@@ -1,0 +1,18 @@
+@model List<LabApp.Models.AuthorItem>
+@{ ViewData["Title"] = "Autorzy"; }
+
+<h2>Zarządzanie autorami</h2>
+<form asp-action="Create" method="post" class="row g-2 mb-4">
+    <div class="col-auto">
+        <input type="text" name="name" class="form-control" placeholder="Imię i nazwisko autora" required />
+    </div>
+    <div class="col-auto">
+        <button type="submit" class="btn btn-success">Dodaj autora</button>
+    </div>
+</form>
+<ul class="list-group">
+    @foreach (var a in Model)
+    {
+        <li class="list-group-item">@a.Id. @a.Name</li>
+    }
+</ul>

@@ -1,0 +1,17 @@
+@{
+    ViewData["Title"] = $"Błąd {ViewBag.StatusCode}";
+}
+
+<div class="alert alert-danger mt-4">
+    <h1>Błąd HTTP @ViewBag.StatusCode</h1>
+    <p>
+        @(ViewBag.StatusCode switch
+        {
+            404 => "Nie znaleziono strony lub zasobu o podanym adresie.",
+            418 => "I'm a teapot! (Kod 418 przechwycony przez middleware statusów).",
+            500 => $"Wystąpił wewnętrzny błąd serwera: {ViewBag.ErrorMessage}",
+            _ => "Wystąpił nieoczekiwany błąd podczas przetwarzania żądania."
+        })
+    </p>
+    <a asp-controller="Home" asp-action="Index" class="btn btn-primary">Strona główna</a>
+</div>
