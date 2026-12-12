@@ -1,13 +1,26 @@
+using LabApp.Data;
 using LabApp.Filters;
 using LabApp.Middleware;
+using LabApp.Services;
+using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
+
+builder.Services.AddDbContext<AppDbContext>(o =>
+    o.UseSqlite(builder.Configuration.GetConnectionString("Default")));
+builder.Services.AddScoped<IBookService, BookService>();
 
 builder.Services.AddSingleton<RequestStats>();
 builder.Services.AddScoped<LogActionFilter>();
 builder.Services.AddControllersWithViews(o => o.Filters.Add<GlobalExceptionFilter>());
 
 var app = builder.Build();
+
+using (var scope = app.Services.CreateScope())
+{
+    var db = scope.ServiceProvider.GetRequiredService<AppDbContext>();
+    await db.Database.MigrateAsync();
+}
 
 app.UseMiddleware<RequestTimingMiddleware>();
 

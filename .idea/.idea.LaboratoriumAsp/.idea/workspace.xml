@@ -15,28 +15,34 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="d43a917c-5d63-48c9-a763-6773af7874ac" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/LabApp/Areas/Admin/Controllers/AuthorsController.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LabApp/Areas/Admin/Controllers/DashboardController.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LabApp/Areas/Admin/Views/_ViewImports.cshtml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LabApp/Areas/Admin/Views/_ViewStart.cshtml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LabApp/Filters/AppFilters.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LabApp/Middleware/RequestTimingMiddleware.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LabApp/Models/AuthorStoreMemory.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LabApp/Views/Book/Details.cshtml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/LabApp/Views/Home/HttpStatus.cshtml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabApp/Data/AppDbContext.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabApp/Services/BookService.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LabApp/Views/Book/Delete.cshtml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.LaboratoriumAsp/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.LaboratoriumAsp/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LabApp/Controllers/BookController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/Controllers/BookController.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/LabApp/Controllers/HomeController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/Controllers/HomeController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LabApp/LabApp.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/LabApp.csproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LabApp/Models/Book.cs" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/Models/Book.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LabApp/Models/BookFormViewModel.cs" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/Models/BookFormViewModel.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LabApp/Models/BookStoreMemory.cs" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/Models/BookStoreMemory.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LabApp/Models/IsbnAttribute.cs" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/Models/IsbnAttribute.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LabApp/Models/NotInFutureAttribute.cs" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/Models/NotInFutureAttribute.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LabApp/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/Program.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LabApp/Views/Book/Create.cshtml" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/Views/Book/Create.cshtml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LabApp/Views/Book/Details.cshtml" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/Views/Book/Details.cshtml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LabApp/Views/Book/Index.cshtml" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/Views/Book/Index.cshtml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LabApp/Views/Book/_BookRow.cshtml" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/Views/Book/_BookRow.cshtml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LabApp/appsettings.json" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/appsettings.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LabApp/obj/Debug/net10.0/LabApp.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/obj/Debug/net10.0/LabApp.AssemblyInfo.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LabApp/obj/Debug/net10.0/LabApp.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/obj/Debug/net10.0/LabApp.AssemblyInfoInputs.cache" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LabApp/obj/Debug/net10.0/LabApp.GeneratedMSBuildEditorConfig.editorconfig" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/obj/Debug/net10.0/LabApp.GeneratedMSBuildEditorConfig.editorconfig" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LabApp/obj/Debug/net10.0/LabApp.assets.cache" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/obj/Debug/net10.0/LabApp.assets.cache" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LabApp/obj/LabApp.csproj.nuget.dgspec.json" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/obj/LabApp.csproj.nuget.dgspec.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LabApp/obj/LabApp.csproj.nuget.g.props" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/obj/LabApp.csproj.nuget.g.props" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LabApp/obj/LabApp.csproj.nuget.g.targets" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/obj/LabApp.csproj.nuget.g.targets" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LabApp/obj/project.assets.json" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/obj/project.assets.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LabApp/obj/project.nuget.cache" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/obj/project.nuget.cache" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LabApp/obj/project.packagespec.json" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/obj/project.packagespec.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/LabApp/obj/rider.project.model.nuget.info" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/obj/rider.project.model.nuget.info" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/LabApp/obj/rider.project.restore.info" beforeDir="false" afterPath="$PROJECT_DIR$/LabApp/obj/rider.project.restore.info" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -72,9 +78,13 @@
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/LabApp/Areas/Admin/Controllers/AuthorsController.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/LabApp/Areas/Admin/Controllers/DashboardController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/LabApp/Areas/Admin/Views/Authors/Index.cshtml" root0="FORCE_HIGHLIGHTING" root1="FORCE_HIGHLIGHTING" root2="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/LabApp/Areas/Admin/Views/Dashboard/Index.cshtml" root0="FORCE_HIGHLIGHTING" root1="FORCE_HIGHLIGHTING" root2="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/LabApp/Areas/Admin/Views/Shared/_AdminLayout.cshtml" root0="FORCE_HIGHLIGHTING" root1="FORCE_HIGHLIGHTING" root2="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/LabApp/Areas/Admin/Views/_ViewImports.cshtml" root0="FORCE_HIGHLIGHTING" root1="FORCE_HIGHLIGHTING" root2="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/LabApp/Areas/Admin/Views/_ViewStart.cshtml" root0="FORCE_HIGHLIGHTING" root1="FORCE_HIGHLIGHTING" root2="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/LabApp/Controllers/BookController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/LabApp/Data/AppDbContext.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/LabApp/Filters/AppFilters.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/LabApp/Middleware/RequestTimingMiddleware.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/LabApp/Models/AuthorStoreMemory.cs" root0="FORCE_HIGHLIGHTING" />
@@ -82,7 +92,9 @@
     <setting file="file://$PROJECT_DIR$/LabApp/Models/BookStoreMemory.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/LabApp/Models/IsbnAttribute.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/LabApp/Models/NotInFutureAttribute.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/LabApp/Services/BookService.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/LabApp/Views/Book/Create.cshtml" root0="FORCE_HIGHLIGHTING" root1="FORCE_HIGHLIGHTING" root2="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/LabApp/Views/Book/Delete.cshtml" root0="FORCE_HIGHLIGHTING" root1="FORCE_HIGHLIGHTING" root2="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/LabApp/Views/Book/Details.cshtml" root0="FORCE_HIGHLIGHTING" root1="FORCE_HIGHLIGHTING" root2="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/LabApp/Views/Book/Index.cshtml" root0="FORCE_HIGHLIGHTING" root1="FORCE_HIGHLIGHTING" root2="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/LabApp/Views/Book/_BookRow.cshtml" root0="FORCE_HIGHLIGHTING" root1="FORCE_HIGHLIGHTING" root2="FORCE_HIGHLIGHTING" />
@@ -95,61 +107,61 @@
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0528280275555644" />
-      <entry key="MS500" value="2.6429421812994955" />
-      <entry key="S2" value="5.254810013679672" />
-      <entry key="S5" value="6.22143076921341" />
-      <entry key="S10" value="6.59581490362762" />
-      <entry key="S30" value="6.868731007096243" />
-      <entry key="S60" value="7.13723286250526" />
-      <entry key="M2" value="8.272466127947942" />
-      <entry key="M5" value="14.204917935193883" />
-      <entry key="M10" value="23.99972689714218" />
-      <entry key="M15" value="30.51128931810028" />
-      <entry key="M30" value="40.1810204990309" />
-      <entry key="H1" value="46.76372139789436" />
-      <entry key="H2" value="50.643916590411145" />
-      <entry key="H4" value="52.757811403284805" />
-      <entry key="D1" value="54.61695359789988" />
-      <entry key="W1" value="54.94504409585525" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="8.378299891388268E-269" />
+      <entry key="S2" value="9.567290815358127E-68" />
+      <entry key="S5" value="1.5570969512835925E-27" />
+      <entry key="S10" value="3.950280561488889E-14" />
+      <entry key="S30" value="4.80301555341943E-5" />
+      <entry key="S60" value="0.01668103575353522" />
+      <entry key="M2" value="0.41483199699453976" />
+      <entry key="M5" value="4.401224179508217" />
+      <entry key="M10" value="13.489335658584016" />
+      <entry key="M15" value="20.972682645155743" />
+      <entry key="M30" value="33.86512368797223" />
+      <entry key="H1" value="43.68940119886811" />
+      <entry key="H2" value="49.82861686602973" />
+      <entry key="H4" value="53.273255337736785" />
+      <entry key="D1" value="56.35815006501634" />
+      <entry key="W1" value="56.9077839245892" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="5.065010149197842E-223" />
-      <entry key="S10" value="7.116888469828533E-112" />
-      <entry key="S30" value="8.928189234872147E-38" />
-      <entry key="S60" value="2.9880075694134616E-19" />
-      <entry key="M2" value="5.466267071241086E-10" />
-      <entry key="M5" value="1.972769471705673E-4" />
-      <entry key="M10" value="0.014045531217101302" />
-      <entry key="M15" value="0.058213732541483085" />
-      <entry key="M30" value="0.24127522156550385" />
-      <entry key="H1" value="0.49119774181637277" />
-      <entry key="H2" value="0.70085500769872" />
-      <entry key="H4" value="0.8371708354324822" />
-      <entry key="D1" value="0.9708132201076035" />
-      <entry key="W1" value="0.9957773423853138" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000000206481" />
+      <entry key="S5" value="1.000066784608424" />
+      <entry key="S10" value="1.0116227088954002" />
+      <entry key="S30" value="1.4352299713377534" />
+      <entry key="S60" value="2.1346366671415162" />
+      <entry key="M2" value="2.99511054635987" />
+      <entry key="M5" value="4.569346136773794" />
+      <entry key="M10" value="5.829043002141559" />
+      <entry key="M15" value="6.452608383694268" />
+      <entry key="M30" value="7.325121297872593" />
+      <entry key="H1" value="7.984644868045367" />
+      <entry key="H2" value="8.430071068775218" />
+      <entry key="H4" value="8.696386581063685" />
+      <entry key="D1" value="8.94649135397664" />
+      <entry key="W1" value="8.992280178352544" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.0172827639665085" />
-      <entry key="MS500" value="2.6127355829565087" />
-      <entry key="S2" value="5.232499736207448" />
-      <entry key="S5" value="6.2100416688883495" />
-      <entry key="S10" value="6.589629220421394" />
-      <entry key="S30" value="6.866548157134795" />
-      <entry key="S60" value="7.136032947838245" />
-      <entry key="M2" value="8.271020203781015" />
-      <entry key="M5" value="14.202104608767517" />
-      <entry key="M10" value="24.010690592762867" />
-      <entry key="M15" value="30.566775056769995" />
-      <entry key="M30" value="40.42033178240637" />
-      <entry key="H1" value="47.25366625640787" />
-      <entry key="H2" value="51.34404759562055" />
-      <entry key="H4" value="53.59459045577228" />
-      <entry key="D1" value="55.58769681964195" />
-      <entry key="W1" value="55.940811315121834" />
+      <entry key="MS100" value="0.038740865623093326" />
+      <entry key="MS500" value="0.5219559637108595" />
+      <entry key="S2" value="0.84997952857001" />
+      <entry key="S5" value="0.9371111814746219" />
+      <entry key="S10" value="0.9790328882891808" />
+      <entry key="S30" value="1.4168447976919145" />
+      <entry key="S60" value="2.135697200104093" />
+      <entry key="M2" value="3.3965013524756302" />
+      <entry key="M5" value="8.95735345289855" />
+      <entry key="M10" value="19.307209103207413" />
+      <entry key="M15" value="27.41603752112955" />
+      <entry key="M30" value="41.18423623446825" />
+      <entry key="H1" value="51.670507473838676" />
+      <entry key="H2" value="58.256740501330974" />
+      <entry key="H4" value="61.968615610740095" />
+      <entry key="D1" value="65.30446221362013" />
+      <entry key="W1" value="65.90003829005613" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -175,7 +187,7 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "cidr.known.project.marker": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "lab3",
+    "git-widget-placeholder": "lab4",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",

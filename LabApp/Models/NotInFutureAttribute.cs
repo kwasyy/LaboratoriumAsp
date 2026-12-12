@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace LaboratoriumAsp.Models;
+namespace LabApp.Models;
 
 public class NotInFutureAttribute : ValidationAttribute
 {

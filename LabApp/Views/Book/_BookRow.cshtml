@@ -1,8 +1,11 @@
-@model LaboratoriumAsp.Models.Book
-
+@model LabApp.Models.Book
 <tr>
     <td><a asp-action="Details" asp-route-id="@Model.Id">@Model.Title</a></td>
     <td>@Model.Author</td>
     <td>@Model.PublicationDate?.Year</td>
     <td>@Model.Price.ToString("C")</td>
+    <td>
+        <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-sm btn-warning">Edytuj</a>
+        <a asp-action="Delete" asp-route-id="@Model.Id" class="btn btn-sm btn-danger">Usuń</a>
+    </td>
 </tr>

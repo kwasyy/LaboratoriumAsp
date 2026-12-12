@@ -1,9 +1,10 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace LaboratoriumAsp.Models;
+namespace LabApp.Models;
 
 public class BookFormViewModel : IValidatableObject
 {
+    public int Id { get; set; }
     [Required(ErrorMessage = "Tytuł jest wymagany")]
     [StringLength(200, MinimumLength = 2, ErrorMessage = "Tytuł: 2–200 znaków")]
     [Display(Name = "Tytuł")]
@@ -33,6 +34,7 @@ public class BookFormViewModel : IValidatableObject
     [RegularExpression(@"^[A-Z]{3}-\d{4}$", ErrorMessage = "Kod wydawcy musi być w formacie XXX-1234 (np. PWN-2024)")]
     [Display(Name = "Kod wydawcy")]
     public string? PublisherCode { get; set; }
+    
     
     public IEnumerable<ValidationResult> Validate(ValidationContext validationContext)
     {

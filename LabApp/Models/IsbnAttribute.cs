@@ -1,7 +1,7 @@
 using System.ComponentModel.DataAnnotations;
 using System.Text.RegularExpressions;
 
-namespace LaboratoriumAsp.Models;
+namespace LabApp.Models;
 
 public class IsbnAttribute : ValidationAttribute
 {

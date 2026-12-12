@@ -1,44 +1,41 @@
-@model List<LaboratoriumAsp.Models.Book>
+@model LabApp.Services.PagedResult<LabApp.Models.Book>
+@{ ViewData["Title"] = "Książki"; }
 
-@{
-    ViewData["Title"] = "Książki";
-}
+<h2>Książki (@Model.TotalCount)</h2>
 
-@section Styles {
-    <style>
-        .table-custom-highlight { background-color: #f8f9fa; }
-    </style>
-}
+<div class="d-flex justify-content-between mb-3">
+    <a asp-action="Create" class="btn btn-primary">+ Dodaj książkę</a>
+    <form method="get" asp-action="Index" class="d-flex gap-2">
+        <input type="text" name="search" value="@ViewBag.Search" class="form-control" placeholder="Szukaj po tytule lub ISBN..." />
+        <button type="submit" class="btn btn-outline-secondary">Szukaj</button>
+    </form>
+</div>
 
-<h2>Książki</h2>
-
-<a asp-action="Create" class="btn btn-primary mb-3">+ Dodaj książkę</a>
-
-<table class="table table-striped table-custom-highlight">
+<table class="table table-striped">
     <thead>
     <tr>
-        <th>Tytuł</th>
+        <th><a asp-action="Index" asp-route-sort="title" asp-route-dir="@(ViewBag.Sort == "title" && ViewBag.Dir == "asc" ? "desc" : "asc")" asp-route-search="@ViewBag.Search">Tytuł</a></th>
         <th>Autor</th>
-        <th>Rok</th>
-        <th>Cena</th>
+        <th><a asp-action="Index" asp-route-sort="date" asp-route-dir="@(ViewBag.Sort == "date" && ViewBag.Dir == "asc" ? "desc" : "asc")" asp-route-search="@ViewBag.Search">Rok</a></th>
+        <th><a asp-action="Index" asp-route-sort="price" asp-route-dir="@(ViewBag.Sort == "price" && ViewBag.Dir == "asc" ? "desc" : "asc")" asp-route-search="@ViewBag.Search">Cena</a></th>
+        <th>Akcje</th>
     </tr>
     </thead>
     <tbody>
-    @foreach (var b in Model)
+    @foreach (var b in Model.Items)
     {
         <partial name="_BookRow" model="b" />
     }
     </tbody>
 </table>
 
-@section Footer {
-    <footer class="text-center text-muted mt-4">
-        <small>&copy; Sklep z Książkami - Lab 2</small>
-    </footer>
-}
-
-@section Scripts {
-    <script>
-        console.log("Widok Index został pomyślnie załadowany i uruchomił skrypt!");
-    </script>
-}
+<nav>
+    <ul class="pagination">
+        @for (var p = 1; p <= Model.TotalPages; p++)
+        {
+            <li class="page-item @(p == Model.Page ? "active" : "")">
+                <a class="page-link" asp-action="Index" asp-route-page="@p" asp-route-search="@ViewBag.Search" asp-route-sort="@ViewBag.Sort" asp-route-dir="@ViewBag.Dir">@p</a>
+            </li>
+        }
+    </ul>
+</nav>

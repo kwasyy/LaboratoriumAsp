@@ -1,4 +1,4 @@
-namespace LaboratoriumAsp.Models;
+namespace LabApp.Models;
 
 public static class BookStoreMemory
 {
